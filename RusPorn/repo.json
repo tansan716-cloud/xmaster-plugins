@@ -1,1 +1,13 @@
-
+{
+  "name": "xmaster plugins",
+  "plugins": [
+    {
+      "id": "rusporn",
+      "name": "RusPorn",
+      "version": 1,
+      "versionName": "1.0",
+      "downloadUrl": "rusporn.xplug",
+      "sha256": "<file ko sha256>"
+    }
+  ]
+}
